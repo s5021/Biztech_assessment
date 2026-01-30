@@ -1,0 +1,26 @@
+WORKER PRODUCTIVITY DASHBOARD
+============================
+
+GITHUB REPOSITORY:
+https://github.com/s5021/worker-productivity-dashboard
+
+DEPLOYED APPLICATION:
+https://worker-productivity-dashboard-frontend.onrender.com
+
+BACKEND API:
+https://worker-productivity-backend-b3ka.onrender.com
+
+API HEALTH CHECK:
+https://worker-productivity-backend-b3ka.onrender.com/api/health
+
+---
+
+All requirements fulfilled:
+✅ 6 workers with metrics
+✅ 6 workstations with status
+✅ Event ingestion API
+✅ Database with schema
+✅ Metrics computation
+✅ Dashboard with filtering
+✅ Docker containerization
+✅ Complete README
